@@ -4,7 +4,7 @@ The source code is based on the structure explained below. This is not important
 The architecture uses basic components shared across projects. The libraries are built in .Net Standard.
 
 ### Components
-**TODO**: add image
+![Components](https://github.com/shahzadadil/api-error-handler/blob/master/Resources/Images/Wiki/components.PNG)
 
 ### Flow
 **TODO**: add image
