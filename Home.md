@@ -10,5 +10,7 @@ The future releases would focus on making the framework complete and comprehensi
 
 # Developer documentation
 - [How to contribute](https://github.com/shahzadadil/api-error-handler/wiki/How-to-contribute)
-- Technical structure
-- Development guidelines
+- [Technical structure](https://github.com/shahzadadil/api-error-handler/wiki/Technical-structure)
+- [Development guidelines](https://github.com/shahzadadil/api-error-handler/wiki/Development-guidelines)
+- [Branching strategy](https://github.com/shahzadadil/api-error-handler/wiki/Branching-strategy)
+- [Deployment](https://github.com/shahzadadil/api-error-handler/wiki/Deployment)
