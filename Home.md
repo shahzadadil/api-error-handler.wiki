@@ -9,6 +9,6 @@ The future releases would focus on making the framework complete and comprehensi
 - More error handling options
 
 # Developer documentation
-- How to contribute
+- [How to contribute](https://github.com/shahzadadil/api-error-handler/wiki/How-to-contribute)
 - Technical structure
 - Development guidelines
