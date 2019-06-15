@@ -7,7 +7,7 @@ The architecture uses basic components shared across projects. The libraries are
 ![Components](https://github.com/shahzadadil/api-error-handler/blob/master/Resources/Images/Wiki/components.PNG)
 
 ### Flow
-**TODO**: add image
+![Functional fow](https://github.com/shahzadadil/api-error-handler/blob/master/Resources/Images/Wiki/Cross%20functional%20flow.png)
 
 ## Solution structure
 The structure consists of the following items
